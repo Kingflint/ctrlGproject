@@ -2,8 +2,7 @@
 #include <stdint.h>
 
 typedef struct migration_router {
-    size_t max_endpoints;
-    size_t count;
+    int dummy;
 } migration_router_t;
 
 migration_router_t* router_create(size_t max_endpoints) {
