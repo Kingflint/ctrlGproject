@@ -1,0 +1,5 @@
+*.o
+*.a
+*.so
+test_runner
+test_runner_base
